@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box{
+
+    width: 350px;
+    padding: 40px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    color: white;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+.login-box h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-box p{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.input-box{
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box i{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+}
+
+.input-box input{
+
+    width: 100%;
+    padding: 14px 45px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.15);
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.input-box input::placeholder{
+    color: #eee;
+}
+
+#togglePassword{
+
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    cursor: pointer;
+    color: white;
+}
+
+button{
+
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: white;
+    color: #243b55;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+@keyframes float{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-10px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
